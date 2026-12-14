@@ -1,0 +1,8 @@
+{
+  "name": "Krisbow KW18-620 3D Studio",
+  "description": "Model 3D interaktif alat pengering tangan Krisbow Jet Hand Dryer KW18-620 dengan layar LCD digital suhu & kecepatan angin, kontrol sentuh responsif, lampu LED, pencahayaan realistis, dan ekspor GLB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
